@@ -101,8 +101,6 @@ ABUSECH_KEY=your_threatfox_api_key
 VT_KEY=your_virustotal_api_key
 ```
 
-Do not upload this file to GitHub.
-
 ### 5. Configure monitoring log paths
 
 Configure the Wazuh, Suricata and Zeek log paths according to your environment.
