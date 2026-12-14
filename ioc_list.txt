@@ -1,0 +1,3 @@
+# Your own blocklist: one IP, domain or SHA256 per line.
+# Example (remove the #):
+# 10.10.10.5   # Kali attacker VM

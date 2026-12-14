@@ -1,0 +1,27 @@
+venv/
+__pycache__/
+*.pyc
+soc.env
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pcap
+*.pem
+*.key
+
+# SQLite databases and backups
+*.db*
+*.sqlite*
+*.sqlite3*
+*-shm
+*-wal
+
+# Python backup files
+*.backup
+*.backup_*
+*.before_*
+*_backup.py
+main_old.py
